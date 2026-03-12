@@ -1,5 +1,5 @@
 .education {
-    background-color: var(--bg-secondary);
+    background-color: var(--bg-primary);
     border-top: 1px solid var(--border-glass);
 }
 
@@ -96,5 +96,26 @@
     .edu-card,
     .cert-card {
         flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .edu-card,
+    .cert-card {
+        padding: 16px;
+        gap: 16px;
+    }
+    
+    .edu-icon-container {
+        width: 48px;
+        height: 48px;
+    }
+    
+    .edu-degree {
+        font-size: 1.1rem;
+    }
+    
+    .edu-institution {
+        font-size: 0.95rem;
     }
 }

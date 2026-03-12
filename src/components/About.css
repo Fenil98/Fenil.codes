@@ -127,3 +127,30 @@
         grid-template-columns: 1fr;
     }
 }
+
+@media (max-width: 480px) {
+    .about-subtitle {
+        font-size: 1.5rem;
+    }
+    
+    .about-text {
+        padding: 20px 16px;
+    }
+    
+    .skill-card {
+        padding: 16px;
+    }
+    
+    .skill-header {
+        margin-bottom: 16px;
+    }
+    
+    .skill-icon {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .skill-card h4 {
+        font-size: 1.1rem;
+    }
+}

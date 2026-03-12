@@ -155,3 +155,36 @@
         flex-wrap: wrap;
     }
 }
+
+@media (max-width: 480px) {
+    .timeline::before {
+        left: 16px;
+    }
+
+    .timeline-item {
+        padding-left: 45px;
+    }
+
+    .timeline-dot {
+        width: 32px;
+        height: 32px;
+        left: 0px;
+    }
+    
+    .timeline-dot svg {
+        width: 16px;
+        height: 16px;
+    }
+
+    .timeline-content {
+        padding: 20px;
+    }
+
+    .timeline-role {
+        font-size: 1.2rem;
+    }
+
+    .timeline-company {
+        font-size: 1rem;
+    }
+}
